@@ -8,7 +8,7 @@ try:
         database="examen_sql",   # ta vraie DB Anime
         host="127.0.0.1",
         user="daniel",
-        password="datascientest",
+        password=""XXXXXXX", # --> à remplacer
         port="5432"
     )
 
